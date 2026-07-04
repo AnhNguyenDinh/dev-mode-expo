@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["DevModeModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.devmode.DevModeModule"]
+  }
+}
